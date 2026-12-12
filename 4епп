@@ -1,0 +1,2199 @@
+C:\Program Files\Common Files\VST3\uaudio_ua_1176.vst3
+PS C:\Users\sanjo> PS C:\Users\sanjo>
+PS : Не удалось найти процесс с именем "C:\Users\sanjo>". Убедитесь, что имя процесса введено правильно, и повторите вы
+зов командлета.
+строка:1 знак:1
++ PS C:\Users\sanjo>
++ ~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\sanjo>:String) [Get-Process], ProcessCommandException
+    + FullyQualifiedErrorId : NoProcessFoundForGivenName,Microsoft.PowerShell.Commands.GetProcessCommand
+
+PS C:\Users\sanjo> PS C:\Users\sanjo> $Source = "D:\HVRS\minihost\projects\minihost_desktop\src\main.cpp"
+Get-Process : Не удается найти позиционный параметр, принимающий аргумент "D:\HVRS\minihost\projects\minihost_desktop\s
+rc\main.cpp".
+строка:1 знак:1
++ PS C:\Users\sanjo> $Source = "D:\HVRS\minihost\projects\minihost_desk ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (:) [Get-Process], ParameterBindingException
+    + FullyQualifiedErrorId : PositionalParameterNotFound,Microsoft.PowerShell.Commands.GetProcessCommand
+
+PS C:\Users\sanjo> PS C:\Users\sanjo>
+PS : Не удалось найти процесс с именем "C:\Users\sanjo>". Убедитесь, что имя процесса введено правильно, и повторите вы
+зов командлета.
+строка:1 знак:1
++ PS C:\Users\sanjo>
++ ~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\sanjo>:String) [Get-Process], ProcessCommandException
+    + FullyQualifiedErrorId : NoProcessFoundForGivenName,Microsoft.PowerShell.Commands.GetProcessCommand
+
+PS C:\Users\sanjo> PS C:\Users\sanjo> Write-Host "`n========== AUTO-RENDER IMPLEMENTATION =========="
+Get-Process : Не удается найти позиционный параметр, принимающий аргумент "Write-Host".
+строка:1 знак:1
++ PS C:\Users\sanjo> Write-Host "`n========== AUTO-RENDER IMPLEMENTATIO ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (:) [Get-Process], ParameterBindingException
+    + FullyQualifiedErrorId : PositionalParameterNotFound,Microsoft.PowerShell.Commands.GetProcessCommand
+
+PS C:\Users\sanjo>
+PS C:\Users\sanjo> ========== AUTO-RENDER IMPLEMENTATION ==========
+========== : Имя "==========" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Пров
+ерьте правильность написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ ========== AUTO-RENDER IMPLEMENTATION ==========
++ ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (==========:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> PS C:\Users\sanjo>
+PS : Не удалось найти процесс с именем "C:\Users\sanjo>". Убедитесь, что имя процесса введено правильно, и повторите вы
+зов командлета.
+строка:1 знак:1
++ PS C:\Users\sanjo>
++ ~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\sanjo>:String) [Get-Process], ProcessCommandException
+    + FullyQualifiedErrorId : NoProcessFoundForGivenName,Microsoft.PowerShell.Commands.GetProcessCommand
+
+PS C:\Users\sanjo> PS C:\Users\sanjo> Select-String `
+>> >>     -Path $Source `
+>> >>     -Pattern "auto-render|auto_render|output_path|plugin_path|kDefaultOut" `
+>> >>     -Context 8,12 |
+>> >>     ForEach-Object {
+>> >>         $_.Context.PreContext
+>> >>         $_.Line
+>> >>         $_.Context.PostContext
+>> >>         Write-Host "`n------------------------------"
+>> >>     }
+строка:3 знак:1
++ >>     -Pattern "auto-render|auto_render|output_path|plugin_path|kDef ...
++ ~~~~~~~~~~~~~~~
+выходной поток для этой команды уже перенаправлен.
+строка:4 знак:1
++ >>     -Context 8,12 |
++ ~~~~~~~~~~~~~~~
+выходной поток для этой команды уже перенаправлен.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : StreamAlreadyRedirected
+
+PS C:\Users\sanjo> //   minihost_desktop
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ //   minihost_desktop
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> //       App shell: empty MainWindow with File > Open Plugin / Quit.
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ //       App shell: empty MainWindow with File > Open Plugin / Quit.
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> //       Editor windows are opened on demand via the file chooser; each
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ //       Editor windows are opened on demand via the file chooser; ea ...
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+each : Имя "each" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правил
+ьность написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:68
++ ...        Editor windows are opened on demand via the file chooser; each
++                                                                      ~~~~
+    + CategoryInfo          : ObjectNotFound: (each:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> //       loads its own MH_Plugin and is independently closeable.
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ //       loads its own MH_Plugin and is independently closeable.
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> //
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ //
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> //   minihost_desktop <project.json>
+строка:1 знак:23
++ //   minihost_desktop <project.json>
++                       ~
+Оператор "<" зарезервирован для использования в будущем.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : RedirectionNotSupported
+
+PS C:\Users\sanjo> //       App shell with the project open.
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ //       App shell with the project open.
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> //
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ //
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> //   minihost_desktop <plugin_path> [output.wav]
+строка:1 знак:23
++ //   minihost_desktop <plugin_path> [output.wav]
++                       ~
+Оператор "<" зарезервирован для использования в будущем.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : RedirectionNotSupported
+
+PS C:\Users\sanjo> //       Interactive single-plugin shortcut: opens an EditorWindow on
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ //       Interactive single-plugin shortcut: opens an EditorWindow on
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> //       the supplied plugin (no MainWindow). The window has a
+no : Имя "no" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:31
++ //       the supplied plugin (no MainWindow). The window has a
++                               ~~
+    + CategoryInfo          : ObjectNotFound: (no:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> //       "Render 5s" button that writes a WAV.
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ //       "Render 5s" button that writes a WAV.
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> //
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ //
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> //   minihost_desktop --auto-render <plugin_path> [output.wav]
+строка:1 знак:37
++ //   minihost_desktop --auto-render <plugin_path> [output.wav]
++                                     ~
+Оператор "<" зарезервирован для использования в будущем.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : RedirectionNotSupported
+
+PS C:\Users\sanjo> //       Renders once at startup and quits. Exit 0 on success.
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ //       Renders once at startup and quits. Exit 0 on success.
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> //
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ //
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> //   minihost_desktop --probe [--iterations=N] <plugin_path> [output.wav]
+строка:1 знак:48
++ //   minihost_desktop --probe [--iterations=N] <plugin_path> [output. ...
++                                                ~
+Оператор "<" зарезервирован для использования в будущем.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : RedirectionNotSupported
+
+PS C:\Users\sanjo> //       Phase 0 lifetime/locking probe. Opens the editor, runs N
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ //       Phase 0 lifetime/locking probe. Opens the editor, runs N
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> //       (default 10) consecutive 5 s renders on a worker, and
+default : Имя "default" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте
+правильность написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:11
++ //       (default 10) consecutive 5 s renders on a worker, and
++           ~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (default:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> //       concurrently tweaks random parameters at ~60 Hz from the
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ //       concurrently tweaks random parameters at ~60 Hz from the
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> //       message thread + at high rate from a worker thread. A
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ //       message thread + at high rate from a worker thread. A
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo>
+PS C:\Users\sanjo> ------------------------------
+>> //   minihost_desktop <project.json>
+строка:1 знак:31
++ ------------------------------
++                               ~
+Отсутствует выражение после унарного оператора "--".
+строка:2 знак:2
++ //   minihost_desktop <project.json>
++  ~
+Необходимо предоставить выражение для значения справа от оператора "/".
+строка:2 знак:3
++ //   minihost_desktop <project.json>
++   ~
+Необходимо предоставить выражение для значения справа от оператора "/".
+строка:2 знак:6
++ //   minihost_desktop <project.json>
++      ~~~~~~~~~~~~~~~~
+Непредвиденная лексема "minihost_desktop" в выражении или операторе.
+строка:2 знак:23
++ //   minihost_desktop <project.json>
++                       ~
+Оператор "<" зарезервирован для использования в будущем.
+строка:1 знак:3
++ ------------------------------
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Оператор "--" работает только с переменными или свойствами.
+строка:1 знак:5
++ ------------------------------
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~
+Оператор "--" работает только с переменными или свойствами.
+строка:1 знак:7
++ ------------------------------
++       ~~~~~~~~~~~~~~~~~~~~~~~~
+Оператор "--" работает только с переменными или свойствами.
+строка:1 знак:9
++ ------------------------------
++         ~~~~~~~~~~~~~~~~~~~~~~
+Оператор "--" работает только с переменными или свойствами.
+строка:1 знак:11
++ ------------------------------
++           ~~~~~~~~~~~~~~~~~~~~
+Оператор "--" работает только с переменными или свойствами.
+Выданы сообщения не обо всех ошибках синтаксического анализа.  Исправьте перечисленные в сообщениях ошибки и повторите
+попытку.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingExpressionAfterOperator
+
+PS C:\Users\sanjo> //       App shell with the project open.
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ //       App shell with the project open.
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> //
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ //
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> //   minihost_desktop <plugin_path> [output.wav]
+строка:1 знак:23
++ //   minihost_desktop <plugin_path> [output.wav]
++                       ~
+Оператор "<" зарезервирован для использования в будущем.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : RedirectionNotSupported
+
+PS C:\Users\sanjo> //       Interactive single-plugin shortcut: opens an EditorWindow on
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ //       Interactive single-plugin shortcut: opens an EditorWindow on
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> //       the supplied plugin (no MainWindow). The window has a
+no : Имя "no" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:31
++ //       the supplied plugin (no MainWindow). The window has a
++                               ~~
+    + CategoryInfo          : ObjectNotFound: (no:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> //       "Render 5s" button that writes a WAV.
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ //       "Render 5s" button that writes a WAV.
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> //
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ //
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> //   minihost_desktop --auto-render <plugin_path> [output.wav]
+строка:1 знак:37
++ //   minihost_desktop --auto-render <plugin_path> [output.wav]
++                                     ~
+Оператор "<" зарезервирован для использования в будущем.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : RedirectionNotSupported
+
+PS C:\Users\sanjo> //       Renders once at startup and quits. Exit 0 on success.
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ //       Renders once at startup and quits. Exit 0 on success.
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> //
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ //
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> //   minihost_desktop --probe [--iterations=N] <plugin_path> [output.wav]
+строка:1 знак:48
++ //   minihost_desktop --probe [--iterations=N] <plugin_path> [output. ...
++                                                ~
+Оператор "<" зарезервирован для использования в будущем.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : RedirectionNotSupported
+
+PS C:\Users\sanjo> //       Phase 0 lifetime/locking probe. Opens the editor, runs N
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ //       Phase 0 lifetime/locking probe. Opens the editor, runs N
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> //       (default 10) consecutive 5 s renders on a worker, and
+default : Имя "default" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте
+правильность написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:11
++ //       (default 10) consecutive 5 s renders on a worker, and
++           ~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (default:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> //       concurrently tweaks random parameters at ~60 Hz from the
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ //       concurrently tweaks random parameters at ~60 Hz from the
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> //       message thread + at high rate from a worker thread. A
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ //       message thread + at high rate from a worker thread. A
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> //       watchdog kills the process if the probe exceeds an upper
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ //       watchdog kills the process if the probe exceeds an upper
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> //       time bound. Exit 0 on clean completion.
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ //       time bound. Exit 0 on clean completion.
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> //
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ //
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> //   minihost_desktop --render-project=<project.json> [--render-tail=<s>]
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ //   minihost_desktop --render-project=<project.json> [--render-tail= ...
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> //                    [--render-midi-log]
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ //                    [--render-midi-log]
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo>
+PS C:\Users\sanjo> ------------------------------
+>> //   minihost_desktop <plugin_path> [output.wav]
+строка:1 знак:31
++ ------------------------------
++                               ~
+Отсутствует выражение после унарного оператора "--".
+строка:2 знак:2
++ //   minihost_desktop <plugin_path> [output.wav]
++  ~
+Необходимо предоставить выражение для значения справа от оператора "/".
+строка:2 знак:3
++ //   minihost_desktop <plugin_path> [output.wav]
++   ~
+Необходимо предоставить выражение для значения справа от оператора "/".
+строка:2 знак:6
++ //   minihost_desktop <plugin_path> [output.wav]
++      ~~~~~~~~~~~~~~~~
+Непредвиденная лексема "minihost_desktop" в выражении или операторе.
+строка:2 знак:23
++ //   minihost_desktop <plugin_path> [output.wav]
++                       ~
+Оператор "<" зарезервирован для использования в будущем.
+строка:1 знак:3
++ ------------------------------
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Оператор "--" работает только с переменными или свойствами.
+строка:1 знак:5
++ ------------------------------
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~
+Оператор "--" работает только с переменными или свойствами.
+строка:1 знак:7
++ ------------------------------
++       ~~~~~~~~~~~~~~~~~~~~~~~~
+Оператор "--" работает только с переменными или свойствами.
+строка:1 знак:9
++ ------------------------------
++         ~~~~~~~~~~~~~~~~~~~~~~
+Оператор "--" работает только с переменными или свойствами.
+строка:1 знак:11
++ ------------------------------
++           ~~~~~~~~~~~~~~~~~~~~
+Оператор "--" работает только с переменными или свойствами.
+Выданы сообщения не обо всех ошибках синтаксического анализа.  Исправьте перечисленные в сообщениях ошибки и повторите
+попытку.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingExpressionAfterOperator
+
+PS C:\Users\sanjo> //       Interactive single-plugin shortcut: opens an EditorWindow on
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ //       Interactive single-plugin shortcut: opens an EditorWindow on
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> //       the supplied plugin (no MainWindow). The window has a
+no : Имя "no" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:31
++ //       the supplied plugin (no MainWindow). The window has a
++                               ~~
+    + CategoryInfo          : ObjectNotFound: (no:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> //       "Render 5s" button that writes a WAV.
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ //       "Render 5s" button that writes a WAV.
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> //
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ //
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> //   minihost_desktop --auto-render <plugin_path> [output.wav]
+строка:1 знак:37
++ //   minihost_desktop --auto-render <plugin_path> [output.wav]
++                                     ~
+Оператор "<" зарезервирован для использования в будущем.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : RedirectionNotSupported
+
+PS C:\Users\sanjo> //       Renders once at startup and quits. Exit 0 on success.
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ //       Renders once at startup and quits. Exit 0 on success.
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> //
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ //
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> //   minihost_desktop --probe [--iterations=N] <plugin_path> [output.wav]
+строка:1 знак:48
++ //   minihost_desktop --probe [--iterations=N] <plugin_path> [output. ...
++                                                ~
+Оператор "<" зарезервирован для использования в будущем.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : RedirectionNotSupported
+
+PS C:\Users\sanjo> //       Phase 0 lifetime/locking probe. Opens the editor, runs N
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ //       Phase 0 lifetime/locking probe. Opens the editor, runs N
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> //       (default 10) consecutive 5 s renders on a worker, and
+default : Имя "default" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте
+правильность написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:11
++ //       (default 10) consecutive 5 s renders on a worker, and
++           ~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (default:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> //       concurrently tweaks random parameters at ~60 Hz from the
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ //       concurrently tweaks random parameters at ~60 Hz from the
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> //       message thread + at high rate from a worker thread. A
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ //       message thread + at high rate from a worker thread. A
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> //       watchdog kills the process if the probe exceeds an upper
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ //       watchdog kills the process if the probe exceeds an upper
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> //       time bound. Exit 0 on clean completion.
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ //       time bound. Exit 0 on clean completion.
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> //
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ //
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> //   minihost_desktop --render-project=<project.json> [--render-tail=<s>]
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ //   minihost_desktop --render-project=<project.json> [--render-tail= ...
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> //                    [--render-midi-log]
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ //                    [--render-midi-log]
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> //       Headless render. Same code path as File > Render but with no
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ //       Headless render. Same code path as File > Render but with no
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> //       window; prints progress to stderr and exits with the render's
+>> //       success/failure status. --render-tail extends the render.
+>>
+>> ------------------------------
+>> namespace minihost_desktop {
+>>
+>> namespace {
+>> constexpr double  kSampleRate = 48000.0;
+>> constexpr int     kBlockSize  = 512;
+>> constexpr int     kChannels   = 2;
+>> constexpr double  kRenderSec  = 5.0;
+>> constexpr double  kNoteOffSec = 4.0;
+>> constexpr const char* kDefaultOut = "/tmp/minihost_smoke.wav";
+>>
+>> // How often the autosave timer fires (message thread). Bounds a crash's
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ //       window; prints progress to stderr and exits with the render' ...
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+prints : Имя "prints" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте пр
+авильность написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:18
++ //       window; prints progress to stderr and exits with the render' ...
++                  ~~~~~~
+    + CategoryInfo          : ObjectNotFound: (prints:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> // blast radius to at most this much unsaved canvas editing.
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ // blast radius to at most this much unsaved canvas editing.
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> constexpr int     kAutosaveIntervalMs = 5000;
+constexpr : Имя "constexpr" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Провер
+ьте правильность написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ constexpr int     kAutosaveIntervalMs = 5000;
++ ~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (constexpr:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo>
+PS C:\Users\sanjo> // A juce::Timer that forwards each tick to a std::function. Used for the
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ // A juce::Timer that forwards each tick to a std::function. Used for ...
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> // autosave heartbeat (JUCE ships no lambda-timer of its own).
+JUCE : Имя "JUCE" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правил
+ьность написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:24
++ // autosave heartbeat (JUCE ships no lambda-timer of its own).
++                        ~~~~
+    + CategoryInfo          : ObjectNotFound: (JUCE:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> class CallbackTimer : public juce::Timer
+строка:1 знак:29
++ class CallbackTimer : public juce::Timer
++                             ~
+Отсутствует текст "class" в объявлении "class".
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingTypeBody
+
+PS C:\Users\sanjo> {
+>> public:
+>>     explicit CallbackTimer(std::function<void()> fn) : fn_(std::move(fn)) {}
+>>     void timerCallback() override { if (fn_) fn_(); }
+>>
+>> ------------------------------
+>> public:
+>>     explicit CallbackTimer(std::function<void()> fn) : fn_(std::move(fn)) {}
+>>     void timerCallback() override { if (fn_) fn_(); }
+>> private:
+>>     std::function<void()> fn_;
+>> };
+строка:3 знак:47
++     explicit CallbackTimer(std::function<void()> fn) : fn_(std::move( ...
++                                               ~
+После ''('' ожидалось выражение.
+строка:4 знак:24
++     void timerCallback() override { if (fn_) fn_(); }
++                        ~
+После ''('' ожидалось выражение.
+строка:4 знак:44
++     void timerCallback() override { if (fn_) fn_(); }
++                                            ~
+Отсутствует блок операторов после if ( условие ).
+строка:4 знак:50
++     void timerCallback() override { if (fn_) fn_(); }
++                                                  ~
+После ''('' ожидалось выражение.
+строка:6 знак:31
++ ------------------------------
++                               ~
+Отсутствует выражение после унарного оператора "--".
+строка:7 знак:1
++ public:
++ ~~~~~~~
+Непредвиденная лексема "public:" в выражении или операторе.
+строка:8 знак:47
++     explicit CallbackTimer(std::function<void()> fn) : fn_(std::move( ...
++                                               ~
+После ''('' ожидалось выражение.
+строка:9 знак:24
++     void timerCallback() override { if (fn_) fn_(); }
++                        ~
+После ''('' ожидалось выражение.
+строка:9 знак:44
++     void timerCallback() override { if (fn_) fn_(); }
++                                            ~
+Отсутствует блок операторов после if ( условие ).
+строка:9 знак:50
++     void timerCallback() override { if (fn_) fn_(); }
++                                                  ~
+После ''('' ожидалось выражение.
+Выданы сообщения не обо всех ошибках синтаксического анализа.  Исправьте перечисленные в сообщениях ошибки и повторите
+попытку.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : ExpectedExpression
+
+PS C:\Users\sanjo> } // namespace
+строка:1 знак:1
++ } // namespace
++ ~
+Непредвиденная лексема "}" в выражении или операторе.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : UnexpectedToken
+
+PS C:\Users\sanjo>
+PS C:\Users\sanjo> // Per-window mode. The smoke / probe / auto-render bits drive
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ // Per-window mode. The smoke / probe / auto-render bits drive
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> // EditorWindow's startup-time behaviour; they're meaningful in
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ // EditorWindow's startup-time behaviour; they're meaningful in
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> // "single-plugin shortcut" mode but unused for editors opened from
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ // "single-plugin shortcut" mode but unused for editors opened from
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> // the MainWindow menu.
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:1
++ // the MainWindow menu.
++ ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo> enum class EditorMode { Interactive, AutoRenderAndQuit, ProbeAndQuit };
+строка:1 знак:11
++ enum class EditorMode { Interactive, AutoRenderAndQuit, ProbeAndQuit  ...
++           ~
+Отсутствует текст "enum" в объявлении "enum".
+строка:1 знак:36
++ enum class EditorMode { Interactive, AutoRenderAndQuit, ProbeAndQuit  ...
++                                    ~
+Отсутствует аргумент в списке параметров.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingTypeBody
+
+PS C:\Users\sanjo>
+PS C:\Users\sanjo> struct EditorOptions {
+>>     juce::String plugin_path;
+>>     juce::String descriptor_xml;   // AU: open via mh_open_desc when set
+>>     juce::String output_path;
+>>     EditorMode   mode        = EditorMode::Interactive;
+>>     int          probe_iters = 10;
+>>
+>>
+>> ------------------------------
+>>
+>> // Per-window mode. The smoke / probe / auto-render bits drive
+>> // EditorWindow's startup-time behaviour; they're meaningful in
+>> // "single-plugin shortcut" mode but unused for editors opened from
+>> // the MainWindow menu.
+>> enum class EditorMode { Interactive, AutoRenderAndQuit, ProbeAndQuit };
+>>
+>> struct EditorOptions {
+>>     juce::String plugin_path;
+>>     juce::String descriptor_xml;   // AU: open via mh_open_desc when set
+>>     juce::String output_path;
+>>     EditorMode   mode        = EditorMode::Interactive;
+>>     int          probe_iters = 10;
+>>
+>>     // Optional toolbar override. If toolbar_label is set, EditorWindow
+>>     // shows that button instead of the default "Render 5s -> ...".
+>>     // toolbar_action runs on click (message thread) and receives the
+>>     // window's own plugin.
+>>     juce::String                    toolbar_label;
+>>     std::function<void(MH_Plugin*)> toolbar_action;
+>>
+>>
+>> ------------------------------
+>> // EditorWindow's startup-time behaviour; they're meaningful in
+>> // "single-plugin shortcut" mode but unused for editors opened from
+>> // the MainWindow menu.
+>> enum class EditorMode { Interactive, AutoRenderAndQuit, ProbeAndQuit };
+>>
+>> struct EditorOptions {
+>>     juce::String plugin_path;
+>>     juce::String descriptor_xml;   // AU: open via mh_open_desc when set
+>>     juce::String output_path;
+>>     EditorMode   mode        = EditorMode::Interactive;
+>>     int          probe_iters = 10;
+>>
+>>     // Optional toolbar override. If toolbar_label is set, EditorWindow
+>>     // shows that button instead of the default "Render 5s -> ...".
+>>     // toolbar_action runs on click (message thread) and receives the
+>>     // window's own plugin.
+>>     juce::String                    toolbar_label;
+>>     std::function<void(MH_Plugin*)> toolbar_action;
+>>
+>>     // false: the plugin belongs to the running LiveEngine. The window
+>>     // shows its editor and never closes it; the owner must close the
+>>
+>> ------------------------------
+>>                      private juce::AudioProcessorListener
+>> {
+>> public:
+>>     EditorWindow(EditorOptions opts,
+>>                  MH_Plugin* plugin,
+>>                  juce::AudioProcessor* proc,
+>>                  std::function<void(EditorWindow*)> on_close)
+>>         : juce::DocumentWindow(juce::String("minihost: ")
+>>                                + juce::File(opts.plugin_path).getFileName()
+>>                                + (opts.owns_plugin ? "" : " (live)"),
+>>                                juce::Colours::darkgrey,
+>>                                juce::DocumentWindow::closeButton),
+>>           opts_(std::move(opts)),
+>>           plugin_(plugin),
+>>           proc_(proc),
+>>           on_close_(std::move(on_close))
+строка:9 знак:31
++ ------------------------------
++                               ~
+Отсутствует выражение после унарного оператора "--".
+строка:11 знак:2
++ // Per-window mode. The smoke / probe / auto-render bits drive
++  ~
+Необходимо предоставить выражение для значения справа от оператора "/".
+строка:11 знак:3
++ // Per-window mode. The smoke / probe / auto-render bits drive
++   ~
+Необходимо предоставить выражение для значения справа от оператора "/".
+строка:11 знак:4
++ // Per-window mode. The smoke / probe / auto-render bits drive
++    ~~~~~~~~~~
+Непредвиденная лексема "Per-window" в выражении или операторе.
+строка:15 знак:11
++ enum class EditorMode { Interactive, AutoRenderAndQuit, ProbeAndQuit  ...
++           ~
+Отсутствует текст "enum" в объявлении "enum".
+строка:15 знак:36
++ enum class EditorMode { Interactive, AutoRenderAndQuit, ProbeAndQuit  ...
++                                    ~
+Отсутствует аргумент в списке параметров.
+строка:55 знак:31
++ ------------------------------
++                               ~
+Отсутствует выражение после унарного оператора "--".
+строка:56 знак:22
++                      private juce::AudioProcessorListener
++                      ~~~~~~~
+Непредвиденная лексема "private" в выражении или операторе.
+строка:63 знак:58
++         : juce::DocumentWindow(juce::String("minihost: ")
++                                                          ~
+Отсутствует закрывающий знак ")" в выражении.
+строка:65 знак:70
++                                + (opts.owns_plugin ? "" : " (live)"),
++                                                                      ~
+Отсутствует выражение после ",".
+Выданы сообщения не обо всех ошибках синтаксического анализа.  Исправьте перечисленные в сообщениях ошибки и повторите
+попытку.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingExpressionAfterOperator
+
+PS C:\Users\sanjo>     {
+>>         setUsingNativeTitleBar(true);
+>>
+>>         auto* container = new juce::Component();
+>>         container->setName("container");
+>>
+>> ------------------------------
+>>             renderBtn_.setButtonText(opts_.toolbar_label);
+>>             renderBtn_.onClick = [this] {
+>>                 if (opts_.toolbar_action)
+>>                     runStateCall([this] { opts_.toolbar_action(plugin_); });
+>>             };
+>>         }
+строка:4 знак:47
++         auto* container = new juce::Component();
++                                               ~
+После ''('' ожидалось выражение.
+строка:7 знак:31
++ ------------------------------
++                               ~
+Отсутствует выражение после унарного оператора "--".
+строка:8 знак:13
++             renderBtn_.setButtonText(opts_.toolbar_label);
++             ~~~~~~~~~~~~~~~~~~~~~~~~
+Непредвиденная лексема "renderBtn_.setButtonText" в выражении или операторе.
+строка:10 знак:41
++                 if (opts_.toolbar_action)
++                                         ~
+Отсутствует блок операторов после if ( условие ).
+строка:7 знак:3
++ ------------------------------
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Оператор "--" работает только с переменными или свойствами.
+строка:7 знак:5
++ ------------------------------
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~
+Оператор "--" работает только с переменными или свойствами.
+строка:7 знак:7
++ ------------------------------
++       ~~~~~~~~~~~~~~~~~~~~~~~~
+Оператор "--" работает только с переменными или свойствами.
+строка:7 знак:9
++ ------------------------------
++         ~~~~~~~~~~~~~~~~~~~~~~
+Оператор "--" работает только с переменными или свойствами.
+строка:7 знак:11
++ ------------------------------
++           ~~~~~~~~~~~~~~~~~~~~
+Оператор "--" работает только с переменными или свойствами.
+строка:7 знак:13
++ ------------------------------
++             ~~~~~~~~~~~~~~~~~~
+Оператор "--" работает только с переменными или свойствами.
+Выданы сообщения не обо всех ошибках синтаксического анализа.  Исправьте перечисленные в сообщениях ошибки и повторите
+попытку.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : ExpectedExpression
+
+PS C:\Users\sanjo>         else
+else : Имя "else" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правил
+ьность написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:9
++         else
++         ~~~~
+    + CategoryInfo          : ObjectNotFound: (else:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo>         {
+>>             renderBtn_.setButtonText("Render 5s -> " + opts_.output_path);
+строка:2 знак:55
++             renderBtn_.setButtonText("Render 5s -> " + opts_.output_p ...
++                                                       ~
+Необходимо предоставить выражение для значения справа от оператора "+".
+строка:2 знак:56
++ ...        renderBtn_.setButtonText("Render 5s -> " + opts_.output_path);
++                                                       ~~~~~~~~~~~~~~~~~
+Непредвиденная лексема "opts_.output_path" в выражении или операторе.
+строка:2 знак:55
++             renderBtn_.setButtonText("Render 5s -> " + opts_.output_p ...
++                                                       ~
+Отсутствует закрывающий знак ")" в выражении.
+строка:1 знак:9
++         {
++         ~
+Отсутствует закрывающий знак "}" в блоке операторов или определении типа.
+строка:2 знак:73
++ ...        renderBtn_.setButtonText("Render 5s -> " + opts_.output_path);
++                                                                        ~
+Непредвиденная лексема ")" в выражении или операторе.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : ExpectedValueExpression
+
+PS C:\Users\sanjo>             renderBtn_.onClick = [this] {
+>>                 triggerRender(/*quitWhenDone=*/false);
+>>             };
+renderBtn_.onClick : Имя "renderBtn_.onClick" не распознано как имя командлета, функции, файла сценария или выполняемой
+ программы. Проверьте правильность написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:13
++             renderBtn_.onClick = [this] {
++             ~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (renderBtn_.onClick:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo>         }
+строка:1 знак:9
++         }
++         ~
+Непредвиденная лексема "}" в выражении или операторе.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : UnexpectedToken
+
+PS C:\Users\sanjo>         renderBtn_.setBounds(8, 6, 300, kToolbarHeight - 12);
+строка:1 знак:40
++         renderBtn_.setBounds(8, 6, 300, kToolbarHeight - 12);
++                                        ~
+Отсутствует выражение после ",".
+строка:1 знак:41
++         renderBtn_.setBounds(8, 6, 300, kToolbarHeight - 12);
++                                         ~~~~~~~~~~~~~~
+Непредвиденная лексема "kToolbarHeight" в выражении или операторе.
+строка:1 знак:40
++         renderBtn_.setBounds(8, 6, 300, kToolbarHeight - 12);
++                                        ~
+Отсутствует закрывающий знак ")" в выражении.
+строка:1 знак:60
++         renderBtn_.setBounds(8, 6, 300, kToolbarHeight - 12);
++                                                            ~
+Непредвиденная лексема ")" в выражении или операторе.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingExpressionAfterToken
+
+PS C:\Users\sanjo>         container->addAndMakeVisible(renderBtn_);
+renderBtn_ : Имя "renderBtn_" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Пров
+ерьте правильность написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:38
++         container->addAndMakeVisible(renderBtn_);
++                                      ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (renderBtn_:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo>
+PS C:\Users\sanjo>         // Factory programs. A plugin's own editor usually offers no way
+>>         // to step through the programs the host can see, so the host
+>>         // lists them when there is more than one to choose from.
+>>         const int numPrograms = mh_get_num_programs(plugin_);
+>>         if (numPrograms > 1)
+>>
+>> ------------------------------
+>>         if (renderBusy_.exchange(true)) return;
+>>         renderBtn_.setEnabled(false);
+>>         renderBtn_.setButtonText("Rendering...");
+>>
+>>         if (worker_.joinable()) worker_.join();  // the previous render, done
+>>         juce::Component::SafePointer<EditorWindow> self(this);
+>>         worker_ = std::thread([this, self, quitWhenDone] {
+>>             juce::String error;
+>>             const bool ok = renderToFile(plugin_, opts_.output_path, error);
+>>             juce::MessageManager::callAsync(
+>>                 [self, ok, error, quitWhenDone] {
+>>                 if (self == nullptr) return;
+>>                 auto& w = *self;
+>>                 w.renderBusy_.store(false);
+>>                 w.renderBtn_.setEnabled(true);
+>>                 w.renderBtn_.setButtonText(ok
+>>                     ? juce::String("Rendered -> " + w.opts_.output_path)
+>>                     : juce::String("Render failed: " + error));
+>>                 if (quitWhenDone)
+>>                 {
+>>                     auto* app = juce::JUCEApplication::getInstance();
+>>
+>> ------------------------------
+>>             const bool ok = renderToFile(plugin_, opts_.output_path, error);
+>>             juce::MessageManager::callAsync(
+>>                 [self, ok, error, quitWhenDone] {
+>>                 if (self == nullptr) return;
+>>                 auto& w = *self;
+>>                 w.renderBusy_.store(false);
+>>                 w.renderBtn_.setEnabled(true);
+>>                 w.renderBtn_.setButtonText(ok
+>>                     ? juce::String("Rendered -> " + w.opts_.output_path)
+>>                     : juce::String("Render failed: " + error));
+>>                 if (quitWhenDone)
+>>                 {
+>>                     auto* app = juce::JUCEApplication::getInstance();
+>>                     if (app)
+>>                     {
+>>                         app->setApplicationReturnValue(ok ? 0 : 1);
+>>                         app->systemRequestedQuit();
+>>                     }
+>>                 }
+>>             });
+>>         });
+>>
+>> ------------------------------
+>>     // Save the plugin's current state as a .vstpreset. The class ID is
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:9
++         // Factory programs. A plugin's own editor usually offers no  ...
++         ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo>     // read from the VST3 bundle's moduleinfo.json; AudioUnits have none,
+>>     // so the export is offered only where it can produce a valid file.
+>>     void saveVstPreset()
+>>     {
+>>         char class_id[64] = {0};
+>>         char err[512] = {0};
+>>         if (!mh_vstpreset_read_class_id_from_bundle(
+>>                 opts_.plugin_path.toRawUTF8(), class_id, err, sizeof(err)))
+>>         {
+>>             showPresetMessage("Cannot write a .vstpreset for this plugin",
+>>                               juce::String(err)
+>>                               + "\n\n.vstpreset carries a VST3 class ID; "
+>>                                 "AudioUnits and plugins without a readable "
+>>                                 "moduleinfo.json have none.");
+>>             return;
+>>         }
+>>
+>>         preset_chooser_ = std::make_unique<juce::FileChooser>(
+>>             "Save .vstpreset",
+>>             juce::File::getSpecialLocation(juce::File::userHomeDirectory)
+>>
+>> ------------------------------
+>>                                 "AudioUnits and plugins without a readable "
+>>                                 "moduleinfo.json have none.");
+>>             return;
+>>         }
+>>
+>>         preset_chooser_ = std::make_unique<juce::FileChooser>(
+>>             "Save .vstpreset",
+>>             juce::File::getSpecialLocation(juce::File::userHomeDirectory)
+>>                 .getChildFile(juce::File(opts_.plugin_path).getFileNameWithoutExtension()
+>>                               + ".vstpreset"),
+>>             "*.vstpreset");
+>>         const juce::String cid(class_id);
+>>         preset_chooser_->launchAsync(
+>>             juce::FileBrowserComponent::saveMode
+>>                 | juce::FileBrowserComponent::canSelectFiles
+>>                 | juce::FileBrowserComponent::warnAboutOverwriting,
+>>             [this, cid](const juce::FileChooser& fc) {
+>>                 const auto file = fc.getResult();
+>>                 if (file == juce::File()) return;
+>>
+>>                 int size = 0;
+>>
+>> ------------------------------
+>>             int completed = 0;
+>>             bool ok = true;
+>>             juce::String error;
+>>             for (int i = 0; i < opts_.probe_iters && !closing_.load(); ++i)
+>>             {
+>>                 std::fprintf(stderr,
+>>                     "probe: iter %d / %d starting\n",
+>>                     i + 1, opts_.probe_iters);
+>>                 if (!renderToFile(plugin_, opts_.output_path, error))
+>>                 {
+>>                     ok = false;
+>>                     break;
+>>                 }
+>>                 ++completed;
+>>             }
+>>
+>>             workerTweakStop_.store(true);
+>>             if (workerTweaker_.joinable())
+>>                 workerTweaker_.join();
+>>
+>>             juce::MessageManager::callAsync(
+>>
+>> ------------------------------
+>>                                ? args.removeValueForOption("--scan-format")
+>>                                : juce::String();
+>>             const bool oop = args.removeOptionIfFound("--scan-oop");
+>>             runPluginScan(paths, out_arg, fmt_arg, oop);
+>>             return;
+>>         }
+>>
+>>         EditorOptions cli{};
+>>         cli.output_path = juce::String(kDefaultOut);
+>>
+>>         if (args.removeOptionIfFound("--auto-render"))
+>>             cli.mode = EditorMode::AutoRenderAndQuit;
+>>         if (args.removeOptionIfFound("--probe"))
+>>             cli.mode = EditorMode::ProbeAndQuit;
+>>         if (args.containsOption("--iterations"))
+>>         {
+>>             cli.probe_iters =
+>>                 args.removeValueForOption("--iterations").getIntValue();
+>>             if (cli.probe_iters < 1) cli.probe_iters = 1;
+>>         }
+>>
+>>
+>> ------------------------------
+>>             const bool oop = args.removeOptionIfFound("--scan-oop");
+>>             runPluginScan(paths, out_arg, fmt_arg, oop);
+>>             return;
+>>         }
+>>
+>>         EditorOptions cli{};
+>>         cli.output_path = juce::String(kDefaultOut);
+>>
+>>         if (args.removeOptionIfFound("--auto-render"))
+>>             cli.mode = EditorMode::AutoRenderAndQuit;
+>>         if (args.removeOptionIfFound("--probe"))
+>>             cli.mode = EditorMode::ProbeAndQuit;
+>>         if (args.containsOption("--iterations"))
+>>         {
+>>             cli.probe_iters =
+>>                 args.removeValueForOption("--iterations").getIntValue();
+>>             if (cli.probe_iters < 1) cli.probe_iters = 1;
+>>         }
+>>
+>>         // A project file argument opens in the app shell, not as a plugin.
+>>         juce::File project_arg;
+>>
+>> ------------------------------
+>>             project_arg = juce::File::getCurrentWorkingDirectory()
+>>                               .getChildFile(args.arguments[0].text);
+>>             args.arguments.clear();
+>>         }
+>>
+>>         const bool has_plugin_arg = args.arguments.size() >= 1;
+>>         if (has_plugin_arg)
+>>         {
+>>             cli.plugin_path = args.arguments[0].text;
+>>             if (args.arguments.size() >= 2)
+>>                 cli.output_path = args.arguments[1].text;
+>>         }
+>>
+>>         // The --auto-render / --probe modes both require a plugin
+>>         // path on the command line (they're non-interactive).
+строка:129 знак:61
++         // path on the command line (they're non-interactive).
++                                                             ~
+Непредвиденная лексема ")" в выражении или операторе.
+строка:129 знак:62
++         // path on the command line (they're non-interactive).
++                                                              ~
+Отсутствует выражение после "." в элементе конвейера.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : UnexpectedToken
+
+PS C:\Users\sanjo>         if (cli.mode != EditorMode::Interactive && !has_plugin_arg)
+>>         {
+>>             std::fprintf(stderr,
+>>                 "usage: minihost_desktop "
+>>                 "[--auto-render | --probe [--iterations=N]] "
+>>                 "<plugin_path> [output.wav]\n");
+строка:1 знак:49
++         if (cli.mode != EditorMode::Interactive && !has_plugin_arg)
++                                                 ~~
+Лексема "&&" не является допустимым разделителем операторов в этой версии.
+строка:3 знак:32
++             std::fprintf(stderr,
++                                ~
+Отсутствует аргумент в списке параметров.
+строка:4 знак:43
++                 "usage: minihost_desktop "
++                                           ~
+Отсутствует закрывающий знак ")" в выражении.
+строка:2 знак:9
++         {
++         ~
+Отсутствует закрывающий знак "}" в блоке операторов или определении типа.
+строка:6 знак:47
++                 "<plugin_path> [output.wav]\n");
++                                               ~
+Непредвиденная лексема ")" в выражении или операторе.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : InvalidEndOfLine
+
+PS C:\Users\sanjo>
+PS C:\Users\sanjo> ------------------------------
+>>             args.arguments.clear();
+строка:1 знак:31
++ ------------------------------
++                               ~
+Отсутствует выражение после унарного оператора "--".
+строка:2 знак:13
++             args.arguments.clear();
++             ~~~~~~~~~~~~~~~~~~~~
+Непредвиденная лексема "args.arguments.clear" в выражении или операторе.
+строка:2 знак:34
++             args.arguments.clear();
++                                  ~
+После ''('' ожидалось выражение.
+строка:1 знак:3
++ ------------------------------
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Оператор "--" работает только с переменными или свойствами.
+строка:1 знак:5
++ ------------------------------
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~
+Оператор "--" работает только с переменными или свойствами.
+строка:1 знак:7
++ ------------------------------
++       ~~~~~~~~~~~~~~~~~~~~~~~~
+Оператор "--" работает только с переменными или свойствами.
+строка:1 знак:9
++ ------------------------------
++         ~~~~~~~~~~~~~~~~~~~~~~
+Оператор "--" работает только с переменными или свойствами.
+строка:1 знак:11
++ ------------------------------
++           ~~~~~~~~~~~~~~~~~~~~
+Оператор "--" работает только с переменными или свойствами.
+строка:1 знак:13
++ ------------------------------
++             ~~~~~~~~~~~~~~~~~~
+Оператор "--" работает только с переменными или свойствами.
+строка:1 знак:15
++ ------------------------------
++               ~~~~~~~~~~~~~~~~
+Оператор "--" работает только с переменными или свойствами.
+Выданы сообщения не обо всех ошибках синтаксического анализа.  Исправьте перечисленные в сообщениях ошибки и повторите
+попытку.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingExpressionAfterOperator
+
+PS C:\Users\sanjo>         }
+строка:1 знак:9
++         }
++         ~
+Непредвиденная лексема "}" в выражении или операторе.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : UnexpectedToken
+
+PS C:\Users\sanjo>
+PS C:\Users\sanjo>         const bool has_plugin_arg = args.arguments.size() >= 1;
+строка:1 знак:57
++         const bool has_plugin_arg = args.arguments.size() >= 1;
++                                                         ~
+После ''('' ожидалось выражение.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : ExpectedExpression
+
+PS C:\Users\sanjo>         if (has_plugin_arg)
+>>         {
+>>             cli.plugin_path = args.arguments[0].text;
+>>             if (args.arguments.size() >= 2)
+>>                 cli.output_path = args.arguments[1].text;
+>>         }
+строка:4 знак:37
++             if (args.arguments.size() >= 2)
++                                     ~
+После ''('' ожидалось выражение.
+строка:4 знак:43
++             if (args.arguments.size() >= 2)
++                                           ~
+Отсутствует блок операторов после if ( условие ).
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : ExpectedExpression
+
+PS C:\Users\sanjo>
+PS C:\Users\sanjo>         // The --auto-render / --probe modes both require a plugin
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:9
++         // The --auto-render / --probe modes both require a plugin
++         ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo>         // path on the command line (they're non-interactive).
+>>         if (cli.mode != EditorMode::Interactive && !has_plugin_arg)
+>>         {
+>>             std::fprintf(stderr,
+>>                 "usage: minihost_desktop "
+>>                 "[--auto-render | --probe [--iterations=N]] "
+>>                 "<plugin_path> [output.wav]\n");
+>>             setApplicationReturnValue(2);
+>>             quit();
+>>
+>> ------------------------------
+>>         const bool has_plugin_arg = args.arguments.size() >= 1;
+>>         if (has_plugin_arg)
+>>         {
+>>             cli.plugin_path = args.arguments[0].text;
+>>             if (args.arguments.size() >= 2)
+>>                 cli.output_path = args.arguments[1].text;
+>>         }
+>>
+>>         // The --auto-render / --probe modes both require a plugin
+>>         // path on the command line (they're non-interactive).
+theyre non-interactive).
+        if (cli.mode != EditorMode::Interactive && !has_plugin_arg)
+        {
+            std::fprintf(stderr,
+                "usage: minihost_desktop "
+                "[--auto-render | --probe [--iterations=N]] "
+                "<plugin_path> [output.wav]\n");
+            setApplicationReturnValue(2);
+            quit();
+------------------------------
+        const bool has_plugin_arg = args.arguments.size() >= 1;
+        if (has_plugin_arg)
+        {
+            cli.plugin_path = args.arguments[0].text;
+            if (args.arguments.size() >= 2)
+                cli.output_path = args.arguments[1].text;
+        }
+        // The --auto-render / --probe modes both require a plugin
+        // path on the command line (theyre : Указанное сочетание подстановочных знаков недопустимо: theyre non-interac
+tive).
+        if (cli.mode != EditorMode::Interactive && !has_plugin_arg)
+        {
+            std::fprintf(stderr,
+                "usage: minihost_desktop "
+                "[--auto-render | --probe [--iterations=N]] "
+                "<plugin_path> [output.wav]
+строка:1 знак:38
++         // path on the command line (they're non-interactive).
++                                      ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [], WildcardPatternException
+    + FullyQualifiedErrorId : RuntimeException
+
+PS C:\Users\sanjo>         if (cli.mode != EditorMode::Interactive && !has_plugin_arg)
+>>         {
+>>             std::fprintf(stderr,
+>>                 "usage: minihost_desktop "
+>>                 "[--auto-render | --probe [--iterations=N]] "
+>>                 "<plugin_path> [output.wav]\n");
+строка:1 знак:49
++         if (cli.mode != EditorMode::Interactive && !has_plugin_arg)
++                                                 ~~
+Лексема "&&" не является допустимым разделителем операторов в этой версии.
+строка:3 знак:32
++             std::fprintf(stderr,
++                                ~
+Отсутствует аргумент в списке параметров.
+строка:4 знак:43
++                 "usage: minihost_desktop "
++                                           ~
+Отсутствует закрывающий знак ")" в выражении.
+строка:2 знак:9
++         {
++         ~
+Отсутствует закрывающий знак "}" в блоке операторов или определении типа.
+строка:6 знак:47
++                 "<plugin_path> [output.wav]\n");
++                                               ~
+Непредвиденная лексема ")" в выражении или операторе.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : InvalidEndOfLine
+
+PS C:\Users\sanjo>             setApplicationReturnValue(2);
+setApplicationReturnValue : Имя "setApplicationReturnValue" не распознано как имя командлета, функции, файла сценария и
+ли выполняемой программы. Проверьте правильность написания имени, а также наличие и правильность пути, после чего повто
+рите попытку.
+строка:1 знак:13
++             setApplicationReturnValue(2);
++             ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (setApplicationReturnValue:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo>             quit();
+строка:1 знак:18
++             quit();
++                  ~
+После ''('' ожидалось выражение.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : ExpectedExpression
+
+PS C:\Users\sanjo>             return;
+PS C:\Users\sanjo>         }
+строка:1 знак:9
++         }
++         ~
+Непредвиденная лексема "}" в выражении или операторе.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : UnexpectedToken
+
+PS C:\Users\sanjo>
+PS C:\Users\sanjo>
+PS C:\Users\sanjo> ------------------------------
+>>         }
+строка:1 знак:31
++ ------------------------------
++                               ~
+Отсутствует выражение после унарного оператора "--".
+строка:2 знак:9
++         }
++         ~
+Непредвиденная лексема "}" в выражении или операторе.
+строка:1 знак:3
++ ------------------------------
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Оператор "--" работает только с переменными или свойствами.
+строка:1 знак:5
++ ------------------------------
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~
+Оператор "--" работает только с переменными или свойствами.
+строка:1 знак:7
++ ------------------------------
++       ~~~~~~~~~~~~~~~~~~~~~~~~
+Оператор "--" работает только с переменными или свойствами.
+строка:1 знак:9
++ ------------------------------
++         ~~~~~~~~~~~~~~~~~~~~~~
+Оператор "--" работает только с переменными или свойствами.
+строка:1 знак:11
++ ------------------------------
++           ~~~~~~~~~~~~~~~~~~~~
+Оператор "--" работает только с переменными или свойствами.
+строка:1 знак:13
++ ------------------------------
++             ~~~~~~~~~~~~~~~~~~
+Оператор "--" работает только с переменными или свойствами.
+строка:1 знак:15
++ ------------------------------
++               ~~~~~~~~~~~~~~~~
+Оператор "--" работает только с переменными или свойствами.
+строка:1 знак:17
++ ------------------------------
++                 ~~~~~~~~~~~~~~
+Оператор "--" работает только с переменными или свойствами.
+Выданы сообщения не обо всех ошибках синтаксического анализа.  Исправьте перечисленные в сообщениях ошибки и повторите
+попытку.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingExpressionAfterOperator
+
+PS C:\Users\sanjo>
+PS C:\Users\sanjo>         // The --auto-render / --probe modes both require a plugin
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:9
++         // The --auto-render / --probe modes both require a plugin
++         ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo>         // path on the command line (they're non-interactive).
+>>         if (cli.mode != EditorMode::Interactive && !has_plugin_arg)
+>>         {
+>>             std::fprintf(stderr,
+>>                 "usage: minihost_desktop "
+>>                 "[--auto-render | --probe [--iterations=N]] "
+>>                 "<plugin_path> [output.wav]\n");
+>>             setApplicationReturnValue(2);
+>>             quit();
+>>             return;
+>>         }
+>>
+>>         if (cli.mode == EditorMode::ProbeAndQuit)
+>>             startWatchdog(15 * cli.probe_iters + 30);
+>>
+>>         // Restore audio device / MIDI input choice from prior runs.
+>>         // Headless modes (auto-render / probe / single-plugin shortcut)
+>>         // don't open a MainWindow but still benefit from the load
+>>
+строка:18 знак:67
++         // don't open a MainWindow but still benefit from the load
++                                                                   ~
+Отсутствует закрывающий знак ")" в выражении.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingEndParenthesisInExpression
+
+PS C:\Users\sanjo> ------------------------------
+>>
+строка:1 знак:31
++ ------------------------------
++                               ~
+Отсутствует выражение после унарного оператора "--".
+строка:1 знак:3
++ ------------------------------
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Оператор "--" работает только с переменными или свойствами.
+строка:1 знак:5
++ ------------------------------
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~
+Оператор "--" работает только с переменными или свойствами.
+строка:1 знак:7
++ ------------------------------
++       ~~~~~~~~~~~~~~~~~~~~~~~~
+Оператор "--" работает только с переменными или свойствами.
+строка:1 знак:9
++ ------------------------------
++         ~~~~~~~~~~~~~~~~~~~~~~
+Оператор "--" работает только с переменными или свойствами.
+строка:1 знак:11
++ ------------------------------
++           ~~~~~~~~~~~~~~~~~~~~
+Оператор "--" работает только с переменными или свойствами.
+строка:1 знак:13
++ ------------------------------
++             ~~~~~~~~~~~~~~~~~~
+Оператор "--" работает только с переменными или свойствами.
+строка:1 знак:15
++ ------------------------------
++               ~~~~~~~~~~~~~~~~
+Оператор "--" работает только с переменными или свойствами.
+строка:1 знак:17
++ ------------------------------
++                 ~~~~~~~~~~~~~~
+Оператор "--" работает только с переменными или свойствами.
+строка:1 знак:19
++ ------------------------------
++                   ~~~~~~~~~~~~
+Оператор "--" работает только с переменными или свойствами.
+Выданы сообщения не обо всех ошибках синтаксического анализа.  Исправьте перечисленные в сообщениях ошибки и повторите
+попытку.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingExpressionAfterOperator
+
+PS C:\Users\sanjo>         // The --auto-render / --probe modes both require a plugin
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:9
++         // The --auto-render / --probe modes both require a plugin
++         ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo>         // path on the command line (they're non-interactive).
+>>         if (cli.mode != EditorMode::Interactive && !has_plugin_arg)
+>>         {
+>>             std::fprintf(stderr,
+>>                 "usage: minihost_desktop "
+>>                 "[--auto-render | --probe [--iterations=N]] "
+>>                 "<plugin_path> [output.wav]\n");
+>>             setApplicationReturnValue(2);
+>>             quit();
+>>             return;
+>>         }
+>>
+>>         if (cli.mode == EditorMode::ProbeAndQuit)
+>>             startWatchdog(15 * cli.probe_iters + 30);
+>>
+>>         // Restore audio device / MIDI input choice from prior runs.
+>>         // Headless modes (auto-render / probe / single-plugin shortcut)
+>>         // don't open a MainWindow but still benefit from the load
+>>         // (cheap; no callback attached without Start Live).
+строка:18 знак:67
++         // don't open a MainWindow but still benefit from the load
++                                                                   ~
+Отсутствует закрывающий знак ")" в выражении.
+строка:19 знак:18
++         // (cheap; no callback attached without Start Live).
++                  ~
+Отсутствует закрывающий знак ")" в выражении.
+строка:19 знак:59
++         // (cheap; no callback attached without Start Live).
++                                                           ~
+Непредвиденная лексема ")" в выражении или операторе.
+строка:19 знак:60
++         // (cheap; no callback attached without Start Live).
++                                                            ~
+Отсутствует выражение после "." в элементе конвейера.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingEndParenthesisInExpression
+
+PS C:\Users\sanjo>
+PS C:\Users\sanjo> ------------------------------
+>>             quit();
+строка:1 знак:31
++ ------------------------------
++                               ~
+Отсутствует выражение после унарного оператора "--".
+строка:2 знак:13
++             quit();
++             ~~~~
+Непредвиденная лексема "quit" в выражении или операторе.
+строка:2 знак:18
++             quit();
++                  ~
+После ''('' ожидалось выражение.
+строка:1 знак:3
++ ------------------------------
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Оператор "--" работает только с переменными или свойствами.
+строка:1 знак:5
++ ------------------------------
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~
+Оператор "--" работает только с переменными или свойствами.
+строка:1 знак:7
++ ------------------------------
++       ~~~~~~~~~~~~~~~~~~~~~~~~
+Оператор "--" работает только с переменными или свойствами.
+строка:1 знак:9
++ ------------------------------
++         ~~~~~~~~~~~~~~~~~~~~~~
+Оператор "--" работает только с переменными или свойствами.
+строка:1 знак:11
++ ------------------------------
++           ~~~~~~~~~~~~~~~~~~~~
+Оператор "--" работает только с переменными или свойствами.
+строка:1 знак:13
++ ------------------------------
++             ~~~~~~~~~~~~~~~~~~
+Оператор "--" работает только с переменными или свойствами.
+строка:1 знак:15
++ ------------------------------
++               ~~~~~~~~~~~~~~~~
+Оператор "--" работает только с переменными или свойствами.
+Выданы сообщения не обо всех ошибках синтаксического анализа.  Исправьте перечисленные в сообщениях ошибки и повторите
+попытку.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingExpressionAfterOperator
+
+PS C:\Users\sanjo>             return;
+PS C:\Users\sanjo>         }
+строка:1 знак:9
++         }
++         ~
+Непредвиденная лексема "}" в выражении или операторе.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : UnexpectedToken
+
+PS C:\Users\sanjo>
+PS C:\Users\sanjo>         if (cli.mode == EditorMode::ProbeAndQuit)
+>>             startWatchdog(15 * cli.probe_iters + 30);
+строка:1 знак:49
++         if (cli.mode == EditorMode::ProbeAndQuit)
++                                                 ~
+Отсутствует блок операторов после if ( условие ).
+строка:2 знак:31
++             startWatchdog(15 * cli.probe_iters + 30);
++                               ~
+Необходимо предоставить выражение для значения справа от оператора "*".
+строка:2 знак:32
++             startWatchdog(15 * cli.probe_iters + 30);
++                                ~~~~~~~~~~~~~~~
+Непредвиденная лексема "cli.probe_iters" в выражении или операторе.
+строка:2 знак:31
++             startWatchdog(15 * cli.probe_iters + 30);
++                               ~
+Отсутствует закрывающий знак ")" в выражении.
+строка:2 знак:52
++             startWatchdog(15 * cli.probe_iters + 30);
++                                                    ~
+Непредвиденная лексема ")" в выражении или операторе.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingStatementBlock
+
+PS C:\Users\sanjo>
+PS C:\Users\sanjo>         // Restore audio device / MIDI input choice from prior runs.
+// : Имя "//" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Проверьте правильнос
+ть написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:9
++         // Restore audio device / MIDI input choice from prior runs.
++         ~~
+    + CategoryInfo          : ObjectNotFound: (//:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo>         // Headless modes (auto-render / probe / single-plugin shortcut)
+auto-render : Имя "auto-render" не распознано как имя командлета, функции, файла сценария или выполняемой программы. Пр
+оверьте правильность написания имени, а также наличие и правильность пути, после чего повторите попытку.
+строка:1 знак:28
++         // Headless modes (auto-render / probe / single-plugin shortc ...
++                            ~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (auto-render:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\Users\sanjo>         // don't open a MainWindow but still benefit from the load
+>>         // (cheap; no callback attached without Start Live).
+>>         loadSettingsFromDisk();
+>>
+>>         if (has_plugin_arg)
+>>         {
+>>             // Single-plugin shortcut: skip the MainWindow.
+>>             openPluginEditor(cli);
+>>         }
+>>         else
+>>         {
+>>             // App shell: empty MainWindow waiting for File > Open Plugin.
+>>
+>> ------------------------------
+>>             openPluginEditor(cli);
+>>         }
+>>         else
+>>         {
+>>             // App shell: empty MainWindow waiting for File > Open Plugin.
+>>             mainWindow_ = std::make_unique<MainWindow>(
+>>                 [this](juce::String path) {
+>>                     EditorOptions opts{};
+>>                     opts.plugin_path = path;
+>>                     opts.output_path = juce::String(kDefaultOut);
+>>                     opts.mode        = EditorMode::Interactive;
+>>                     openPluginEditor(opts);
+>>                 },
+>>                 [this](juce::String project_path) {
+>>                     confirmDiscardUnsaved("opening another project",
+>>                         [this, project_path]() {
+>>                             openProjectInCanvas(juce::File(project_path));
+>>                         });
+>>                 },
+>>                 [this](juce::String project_path) {
+>>                     runProjectRender(juce::File(project_path));
+>>
+>> ------------------------------
+>>         }
+>>         else
+>>         {
+>>             // App shell: empty MainWindow waiting for File > Open Plugin.
+>>             mainWindow_ = std::make_unique<MainWindow>(
+>>                 [this](juce::String path) {
+>>                     EditorOptions opts{};
+>>                     opts.plugin_path = path;
+>>                     opts.output_path = juce::String(kDefaultOut);
+>>                     opts.mode        = EditorMode::Interactive;
+>>                     openPluginEditor(opts);
+>>                 },
+>>                 [this](juce::String project_path) {
+>>                     confirmDiscardUnsaved("opening another project",
+>>                         [this, project_path]() {
+>>                             openProjectInCanvas(juce::File(project_path));
+>>                         });
+>>                 },
+>>                 [this](juce::String project_path) {
+>>                     runProjectRender(juce::File(project_path));
+>>                 },
+>>
+>> ------------------------------
+>>
+>> private:
+>>     // Open a standalone editor for a library/browse pick. Real files
+>>     // (VST3/LV2) open by path; AudioUnits (no file path) open via their
+>>     // serialized descriptor.
+>>     void openPluginEditorFromDescription(const juce::PluginDescription& pd)
+>>     {
+>>         EditorOptions opts{};
+>>         opts.output_path = juce::String(kDefaultOut);
+>>         opts.mode        = EditorMode::Interactive;
+>>         if (loadsByPath(pd))
+>>             opts.plugin_path = pd.fileOrIdentifier;
+>>         else if (auto xml = pd.createXml())
+>>             opts.descriptor_xml = xml->toString();
+>>         else
+>>             opts.plugin_path = pd.fileOrIdentifier;
+>>         openPluginEditor(opts);
+>>     }
+>>
+>>     void openPluginEditor(EditorOptions opts)
+>>     {
+>>
+>> ------------------------------
+>>     // (VST3/LV2) open by path; AudioUnits (no file path) open via their
+>>     // serialized descriptor.
+>>     void openPluginEditorFromDescription(const juce::PluginDescription& pd)
+>>     {
+>>         EditorOptions opts{};
+>>         opts.output_path = juce::String(kDefaultOut);
+>>         opts.mode        = EditorMode::Interactive;
+>>         if (loadsByPath(pd))
+>>             opts.plugin_path = pd.fileOrIdentifier;
+>>         else if (auto xml = pd.createXml())
+>>             opts.descriptor_xml = xml->toString();
+>>         else
+>>             opts.plugin_path = pd.fileOrIdentifier;
+>>         openPluginEditor(opts);
+>>     }
+>>
+>>     void openPluginEditor(EditorOptions opts)
+>>     {
+>>         auto loaded = loadPlugin(opts.plugin_path, opts.descriptor_xml);
+>>         if (loaded.plugin == nullptr)
+>>         {
+>>
+>> ------------------------------
+>>         EditorOptions opts{};
+>>         opts.output_path = juce::String(kDefaultOut);
+>>         opts.mode        = EditorMode::Interactive;
+>>         if (loadsByPath(pd))
+>>             opts.plugin_path = pd.fileOrIdentifier;
+>>         else if (auto xml = pd.createXml())
+>>             opts.descriptor_xml = xml->toString();
+>>         else
+>>             opts.plugin_path = pd.fileOrIdentifier;
+>>         openPluginEditor(opts);
+>>     }
+>>
+>>     void openPluginEditor(EditorOptions opts)
+>>     {
+>>         auto loaded = loadPlugin(opts.plugin_path, opts.descriptor_xml);
+>>         if (loaded.plugin == nullptr)
+>>         {
+>>             std::fprintf(stderr, "%s\n", loaded.error.toRawUTF8());
+>>             juce::AlertWindow::showMessageBoxAsync(
+>>                 juce::AlertWindow::WarningIcon,
+>>                 "Failed to load plugin",
+>>
+>> ------------------------------
+>>             opts.descriptor_xml = xml->toString();
+>>         else
+>>             opts.plugin_path = pd.fileOrIdentifier;
+>>         openPluginEditor(opts);
+>>     }
+>>
+>>     void openPluginEditor(EditorOptions opts)
+>>     {
+>>         auto loaded = loadPlugin(opts.plugin_path, opts.descriptor_xml);
+>>         if (loaded.plugin == nullptr)
+>>         {
+>>             std::fprintf(stderr, "%s\n", loaded.error.toRawUTF8());
+>>             juce::AlertWindow::showMessageBoxAsync(
+>>                 juce::AlertWindow::WarningIcon,
+>>                 "Failed to load plugin",
+>>                 loaded.error);
+>>             // For non-interactive modes, also exit nonzero.
+>>             if (opts.mode != EditorMode::Interactive)
+>>             {
+>>                 setApplicationReturnValue(1);
+>>                 quit();
+>>
+>> ------------------------------
+>>     // failing. Asserts:
+>>     //   1. opening creates a window;
+>>     //   2. re-requesting while open reuses it (no second window stacked);
+>>     //   3. after dismissal the tracking pointer reads null (not dangling);
+>>     //   4. reopening after dismissal yields a live, fully-formed window;
+>>     //   5. the same holds a second time round, and the final dismissal
+>>     //      leaves nothing for shutdown() to free.
+>>     // Exit 0 on success, 1 on any broken invariant.
+>>     // Opens a non-live editor on `plugin_path` and checks syncEditorState:
+>>     // an untouched open is clean, a reported edit is an Edit, and an
+>>     // unreported state change is Noise on an unstable plugin and an Edit on
+>>     // a stable one. Returns the exit code.
+>>     int runEditorSyncSelfTest(const juce::String& plugin_path)
+>>     {
+>>         auto fail = [](const juce::String& m) {
+>>             std::fprintf(stderr, "editor-sync-selftest FAIL: %s\n", m.toRawUTF8());
+>>             return 1;
+>>         };
+>>         auto loaded = loadPlugin(plugin_path);
+>>         if (loaded.plugin == nullptr) return fail(loaded.error);
+>>         if (mh_get_num_params(loaded.plugin) < 1)
+>>
+>> ------------------------------
+>>     //   4. reopening after dismissal yields a live, fully-formed window;
+>>     //   5. the same holds a second time round, and the final dismissal
+>>     //      leaves nothing for shutdown() to free.
+>>     // Exit 0 on success, 1 on any broken invariant.
+>>     // Opens a non-live editor on `plugin_path` and checks syncEditorState:
+>>     // an untouched open is clean, a reported edit is an Edit, and an
+>>     // unreported state change is Noise on an unstable plugin and an Edit on
+>>     // a stable one. Returns the exit code.
+>>     int runEditorSyncSelfTest(const juce::String& plugin_path)
+>>     {
+>>         auto fail = [](const juce::String& m) {
+>>             std::fprintf(stderr, "editor-sync-selftest FAIL: %s\n", m.toRawUTF8());
+>>             return 1;
+>>         };
+>>         auto loaded = loadPlugin(plugin_path);
+>>         if (loaded.plugin == nullptr) return fail(loaded.error);
+>>         if (mh_get_num_params(loaded.plugin) < 1)
+>>         {
+>>             mh_close(loaded.plugin);
+>>             return fail("plugin has no parameters");
+>>         }
+>>
+>> ------------------------------
+>>     // unreported state change is Noise on an unstable plugin and an Edit on
+>>     // a stable one. Returns the exit code.
+>>     int runEditorSyncSelfTest(const juce::String& plugin_path)
+>>     {
+>>         auto fail = [](const juce::String& m) {
+>>             std::fprintf(stderr, "editor-sync-selftest FAIL: %s\n", m.toRawUTF8());
+>>             return 1;
+>>         };
+>>         auto loaded = loadPlugin(plugin_path);
+>>         if (loaded.plugin == nullptr) return fail(loaded.error);
+>>         if (mh_get_num_params(loaded.plugin) < 1)
+>>         {
+>>             mh_close(loaded.plugin);
+>>             return fail("plugin has no parameters");
+>>         }
+>>
+>>         EditorOptions opts{};
+>>         opts.plugin_path    = plugin_path;
+>>         opts.mode           = EditorMode::Interactive;
+>>         opts.toolbar_label  = "Capture State";
+>>         opts.toolbar_action = [](MH_Plugin*) {};
+>>
+>> ------------------------------
+>>         if (loaded.plugin == nullptr) return fail(loaded.error);
+>>         if (mh_get_num_params(loaded.plugin) < 1)
+>>         {
+>>             mh_close(loaded.plugin);
+>>             return fail("plugin has no parameters");
+>>         }
+>>
+>>         EditorOptions opts{};
+>>         opts.plugin_path    = plugin_path;
+>>         opts.mode           = EditorMode::Interactive;
+>>         opts.toolbar_label  = "Capture State";
+>>         opts.toolbar_action = [](MH_Plugin*) {};
+>>         opts.node_id        = "fx";
+>>         // Owns and closes loaded.plugin.
+>>         auto w = std::make_unique<EditorWindow>(
+>>             std::move(opts), loaded.plugin, loaded.proc,
+>>             [](EditorWindow*) {});
+>>         armEditorBaseline(*w);
+>>         std::fprintf(stderr, "editor-sync-selftest: editor=%s\n",
+>>                      w->hasPluginEditor() ? "plugin" : "placeholder");
+>>
+>>
+>> ------------------------------
+>>             [](EditorWindow*) {});
+>>         armEditorBaseline(*w);
+>>         std::fprintf(stderr, "editor-sync-selftest: editor=%s\n",
+>>                      w->hasPluginEditor() ? "plugin" : "placeholder");
+>>
+>>         project::ProjectDocument doc;
+>>         project::PluginNodeSpec spec;
+>>         spec.id        = "fx";
+>>         spec.path      = juce::File(plugin_path);
+>>         spec.state_b64 = w->stateBaseline();
+>>         doc.plugins.push_back(spec);
+>>         auto& state = doc.plugins.back().state_b64;
+>>
+>>         if (!w->stateStable())         return fail("fixture state is not stable");
+>>         if (w->touched())              return fail("touched right after open");
+>>         if (syncEditorState(*w, doc) != EditorSync::None)
+>>             return fail("untouched open was not clean");
+>>
+>>         // A host-notified parameter change is a reported edit.
+>>         mh_set_param(loaded.plugin, 0, 0.25f);
+>>         if (!w->touched())             return fail("parameter change not reported");
+>>
+>> ------------------------------
+>>             juce::MemoryBlock mb;
+>>             juce::MemoryOutputStream os(mb, false);
+>>             if (juce::Base64::convertFromBase64(os, spec.descriptor))
+>>                 desc_xml = juce::String::fromUTF8(
+>>                     static_cast<const char*>(mb.getData()), (int) mb.getSize());
+>>         }
+>>
+>>         EditorOptions opts{};
+>>         opts.plugin_path    = spec.path.getFullPathName();
+>>         opts.descriptor_xml = desc_xml;
+>>         opts.output_path    = juce::String(kDefaultOut);
+>>         opts.mode           = EditorMode::Interactive;
+>>         opts.toolbar_label  = "Capture State";
+>>         opts.node_id        = spec.id;
+>>
+>>         // The node id is read from the window at click time: a rename
+>>         // moves it (setOnNodeRenamed).
+>>         opts.toolbar_action = [this](MH_Plugin* p) {
+>>             for (auto* w : editors_)
+>>                 if (w->plugin() == p)
+>>                 {
+>>
+>> ------------------------------
+>>             if (juce::Base64::convertFromBase64(os, spec.descriptor))
+>>                 desc_xml = juce::String::fromUTF8(
+>>                     static_cast<const char*>(mb.getData()), (int) mb.getSize());
+>>         }
+>>
+>>         EditorOptions opts{};
+>>         opts.plugin_path    = spec.path.getFullPathName();
+>>         opts.descriptor_xml = desc_xml;
+>>         opts.output_path    = juce::String(kDefaultOut);
+>>         opts.mode           = EditorMode::Interactive;
+>>         opts.toolbar_label  = "Capture State";
+>>         opts.node_id        = spec.id;
+>>
+>>         // The node id is read from the window at click time: a rename
+>>         // moves it (setOnNodeRenamed).
+>>         opts.toolbar_action = [this](MH_Plugin* p) {
+>>             for (auto* w : editors_)
+>>                 if (w->plugin() == p)
+>>                 {
+>>                     captureStateForCanvasPlugin(w->options().node_id, p);
+>>                     return;
+>>
+>> ------------------------------
+>> PS C:\Users\sanjo>
+>> PS C:\Users\sanjo> Write-Host "`n========== SEARCHING UAD 1176 VST3 =========="
+>>
+>> ========== SEARCHING UAD 1176 VST3 ==========
+>> PS C:\Users\sanjo>
+>> PS C:\Users\sanjo> $Roots = @(
+>> >>     "C:\Program Files\Common Files\VST3",
+>> >>     "C:\Program Files\VST3",
+>> >>     "D:\VST3"
+>> >> )
+>> PS C:\Users\sanjo>
+>> PS C:\Users\sanjo> foreach ($Root in $Roots) {
+>> >>     if (Test-Path $Root) {
+>> >>         Get-ChildItem -Path $Root `
+>> >>             -Filter "*1176*.vst3" `
+>> >>             -Recurse `
+>> >>             -Directory `
+>> >>             -ErrorAction SilentlyContinue |
+>> >>             Select-Object -ExpandProperty FullName
+>> >>     }
+>> >> }
+>> C:\Program Files\Common Files\VST3\uaudio_ua_1176.vst3
+>> PS C:\Users\sanjo>
